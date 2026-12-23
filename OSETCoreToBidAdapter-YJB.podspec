@@ -1,8 +1,8 @@
 Pod::Spec.new do |s|
   s.name         = "OSETCoreToBidAdapter-YJB"
   s.module_name  = "OSETCoreToBidAdapter"
-  s.version      = "7.0.3.2"
-  s.summary      = "AdSet广告对接Tobid适配器"
+  s.version      = "7.0.3.3"
+  s.summary      = "OSET iOS 广告聚合适配器"
   s.description  = <<-DESC
                     OSETSDK 是一个专业的广告聚合SDK，提供高效的广告展示和收益优化功能。
                     DESC
@@ -20,8 +20,8 @@ Pod::Spec.new do |s|
   }
   s.prepare_command = <<-'CMD'
     set -eu
-    printf '%s  %s\n' 'f34c184969c2f04ed87f3dd6b7721f39a5451de383dd48f6e41ddc18cf64cb97' 'OSETCoreToBidAdapter-YJB-7.0.3.2.zip' | shasum -a 256 -c -
-    unzip -oq 'OSETCoreToBidAdapter-YJB-7.0.3.2.zip'
+    printf '%s  %s\n' '103b2c18fc3bea9857924426528a083bc0fb1adae6662cf739bcd39dbdde908f' 'OSETCoreToBidAdapter-YJB-7.0.3.3.zip' | shasum -a 256 -c -
+    unzip -oq 'OSETCoreToBidAdapter-YJB-7.0.3.3.zip'
   CMD
   # 主框架文件
   # 检查 OSETToBidAdapter.podspec 关键字段

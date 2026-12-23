@@ -1,8 +1,8 @@
 {
   "name": "OSETCoreToBidAdapter-YJB",
   "module_name": "OSETCoreToBidAdapter",
-  "version": "7.0.3.2",
-  "summary": "AdSet广告对接Tobid适配器",
+  "version": "7.0.3.3",
+  "summary": "OSET iOS 广告聚合适配器",
   "description": "OSETSDK 是一个专业的广告聚合SDK，提供高效的广告展示和收益优化功能。",
   "homepage": "https://github.com/OSETSDK/OSETCoreToBidAdapter-YJB",
   "license": {
@@ -18,9 +18,9 @@
   "static_framework": true,
   "source": {
     "git": "https://github.com/OSETSDK/OSETCoreToBidAdapter-YJB.git",
-    "tag": "7.0.3.2"
+    "tag": "7.0.3.3"
   },
-  "prepare_command": "set -eu\nprintf '%s  %s\\n' 'f34c184969c2f04ed87f3dd6b7721f39a5451de383dd48f6e41ddc18cf64cb97' 'OSETCoreToBidAdapter-YJB-7.0.3.2.zip' | shasum -a 256 -c -\nunzip -oq 'OSETCoreToBidAdapter-YJB-7.0.3.2.zip'",
+  "prepare_command": "set -eu\nprintf '%s  %s\\n' '103b2c18fc3bea9857924426528a083bc0fb1adae6662cf739bcd39dbdde908f' 'OSETCoreToBidAdapter-YJB-7.0.3.3.zip' | shasum -a 256 -c -\nunzip -oq 'OSETCoreToBidAdapter-YJB-7.0.3.3.zip'",
   "source_files": "OSETCoreToBidAdapter/**/*.{h,m}",
   "frameworks": [
     "Foundation",
